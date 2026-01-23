@@ -1,0 +1,2 @@
+3.13.2 | packaged by conda-forge | (main, Feb 17 2025, 14:10:22) [GCC 13.3.0]
+Linux-5.15.0-152-generic-x86_64-with-glibc2.35

@@ -1,0 +1,7 @@
+   345:     - OT-demand stats (union_mass / cond_mass) are computed on CPU to avoid multi-GPU device mismatch.
+   416:             union_mass = float(gtp0_cpu[tokens_all_u].sum().item()) if tokens_all_u.numel() else 0.0
+   417:             cond_mass  = float(gtp0_cpu[tokens_cond_u].sum().item()) if tokens_cond_u.numel() else 0.0
+   423:                 "alive": int(tokens_all_u.numel()),
+   424:                 "cond_alive": int(tokens_cond_u.numel()),
+   425:                 "union_mass": union_mass,
+   426:                 "cond_mass":  cond_mass,
